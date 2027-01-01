@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Chọn Đúng Máy EAUT — Showroom tư vấn cấu hình laptop theo 35 ngành học tại Trường Đại học Công nghệ Đông Á."
+    />
+    <title>Chọn Đúng Máy EAUT — Showroom phần cứng sinh viên</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@800&family=JetBrains+Mono:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="top" class="app-root">
+      <!-- Thanh tiến độ đọc màu vàng #F5DC26 -->
+      <div aria-hidden="true" class="scroll-progress no-print">
+        <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+      </div>
+
+      <!-- ================= MÀN HÌNH ĐẦU 100svh: SHOWROOM PHẦN CỨNG SINH VIÊN ================= -->
+      <section aria-label="Sân khấu Showroom phần cứng sinh viên" class="hero-stage no-print">
+        <!-- Lớp 1: 6 lớp nền gradient sâu chuyển màu mượt 0,9 giây -->
+        <div id="hero-bg-stack" aria-hidden="true" class="hero-bg-stack"></div>
+
+        <!-- Lớp 2: Lưới chấm kỹ thuật mảnh, mờ dần xuống sàn -->
+        <div aria-hidden="true" class="dot-grid-fade"></div>
+
+        <!-- Lớp 5 (trên): Header tối giản 1 dòng (nghệ thuật, ít chữ) -->
+        <div class="hero-top">
+          <header class="site-header">
+            <a href="#top" class="brand-link">
+              <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <span class="brand-text">Chọn Đúng Máy <span class="accent-yellow">EAUT</span></span>
+            </a>
+
+            <button
+              type="button"
+              id="hero-picker-btn"
+              data-nav-btn="true"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="Chọn ngành học EAUT"
+              class="major-trigger-btn"
+            >
+              <span class="major-trigger-dot" aria-hidden="true"></span>
+              <span id="hero-major-name" class="major-trigger-name">Cơ điện tử</span>
+              <svg class="icon-muted" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+
+            <nav aria-label="Điều hướng tinh gọn" class="top-nav">
+              <a href="#so-sanh" class="nav-link nav-link--sm">So sánh</a>
+              <a href="#checklist" class="btn-checklist-pill">Checklist</a>
+            </nav>
+          </header>
+        </div>
+
+        <!-- Lớp 3 & Lớp 4: Chữ in hoa lớn + Ánh sáng studio + Sân khấu 6 laptop -->
+        <div id="showroom-arena" aria-label="Trưng bày hồ sơ KỸ THUẬT" class="showroom-arena">
+          <div aria-hidden="true" class="studio-halo"></div>
+          <h1 id="hero-giant-title" class="font-display hero-giant-title">KỸ THUẬT</h1>
+
+          <div id="carousel-track" class="carousel-track"></div>
+
+          <div class="arena-arrows">
+            <button
+              type="button"
+              id="prev-profile-btn"
+              data-nav-btn="true"
+              aria-label="Hồ sơ trước"
+              class="arrow-circle-btn"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 19-7-7 7-7"></path>
+                <path d="M19 12H5"></path>
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              id="next-profile-btn"
+              data-nav-btn="true"
+              aria-label="Hồ sơ tiếp theo"
+              class="arrow-circle-btn"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Lớp 5 (đáy): Thanh thông số tối giản kiểu kính mờ, biến đổi theo 3 mức giá -->
+        <div aria-label="Thông số gợi ý theo mức giá" class="dock-outer">
+          <div class="dock-card">
+            <div class="dock-top">
+              <span id="dock-index" class="font-mono dock-index">01 / 06</span>
+              <div id="dock-budget-group" role="group" aria-label="Ngân sách dự kiến" class="segmented-group"></div>
+            </div>
+
+            <div id="dock-spec-grid" class="spec-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DẢI 1: SO SÁNH 3 MỨC GIÁ & TÊN DÒNG MÁY CỤ THỂ ================= -->
+      <section id="so-sanh" class="band-compare print-only-clean">
+        <div class="container stack-lg">
+          <div class="reveal-card section-head">
+            <div>
+              <p class="font-mono eyebrow eyebrow--dynamic">01 · SO SÁNH 3 PHƯƠNG ÁN &amp; TÊN MÁY CỤ THỂ</p>
+              <h2 id="compare-heading" class="section-title section-title--dark">
+                Ngành Cơ điện tử: nên chọn mức giá nào?
+              </h2>
+              <p id="personal-note-box" class="personal-note" hidden></p>
+            </div>
+
+            <div class="action-row no-print">
+              <button type="button" id="compare-picker-btn" class="btn-outline">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <span>Đổi ngành khác</span>
+              </button>
+              <button type="button" id="copy-summary-btn" class="btn-primary">
+                <svg class="icon-yellow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <span id="copy-summary-label">Chép gửi phụ huynh</span>
+              </button>
+              <button type="button" id="print-btn" class="btn-outline">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                  <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path>
+                  <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+                </svg>
+                <span>In / PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="tier-grid" class="tier-grid"></div>
+
+          <div class="reveal-card evidence-box">
+            <div class="evidence-story">
+              <span class="font-mono evidence-tag">Ca thực tế tại EAUT · Sinh viên năm 3 Cơ điện tử</span>
+              <p class="evidence-text">
+                Năm nhất mua <strong>Lenovo i3 / 8GB / 256GB</strong> bị giật lag phải bán đổi; nhờ đàn anh tư vấn
+                sang máy trạm <strong>Dell Precision 7550 (i7 dòng H, 512GB)</strong> và nâng từ
+                <strong>16GB lên 32GB RAM</strong> nhờ có khe rời mới gánh mượt đồ án năm 3.
+              </p>
+            </div>
+            <div class="evidence-meta">
+              <p class="evidence-meta-title">Kiểm chứng dữ liệu · 30/12/2026</p>
+              <p class="evidence-meta-desc">
+                Đối chiếu 35 ngành <code class="font-mono">eaut.edu.vn</code> và hành vi hỏi mua từ 510 bài/bình luận
+                Facebook (mẫu tự chọn tham khảo, không suy rộng thành tỉ lệ toàn quốc).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DẢI 2: CHECKLIST 7 BƯỚC + GIẢI MÃ THU GỌN ================= -->
+      <section id="checklist" class="band-checklist no-print">
+        <div class="container stack-xl">
+          <div>
+            <div class="reveal-card section-head">
+              <div>
+                <p class="font-mono eyebrow eyebrow--yellow">02 · CHECKLIST TẠI CỬA HÀNG</p>
+                <h2 class="section-title section-title--light title-with-icon">
+                  <svg class="icon-yellow" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect>
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                    <path d="m9 14 2 2 4-4"></path>
+                  </svg>
+                  <span>7 bước tự kiểm tra máy trong 5 phút</span>
+                </h2>
+              </div>
+
+              <div class="checklist-counter-wrap">
+                <span id="checklist-counter" class="font-mono checklist-counter">Đã kiểm: 0/7</span>
+                <button type="button" id="checklist-reset-btn" class="checklist-reset-btn" hidden>Đặt lại</button>
+              </div>
+            </div>
+
+            <div class="checklist-track">
+              <div id="checklist-bar" class="checklist-bar"></div>
+            </div>
+
+            <div id="checklist-grid" class="checklist-grid"></div>
+          </div>
+
+          <div class="qa-section">
+            <p class="font-mono qa-eyebrow">Giải mã nhanh nếu còn phân vân (bấm để mở)</p>
+            <div id="qa-list" class="qa-list"></div>
+          </div>
+
+          <footer class="site-footer">
+            <p class="footer-title">
+              Chọn Đúng Máy EAUT · Công cụ tham khảo phi thương mại dành cho sinh viên ĐH Công nghệ Đông Á
+            </p>
+            <p class="footer-sub">
+              Mã nguồn HTML5 + CSS3 + JavaScript thuần &amp; đồ họa SVG gốc; có hỗ trợ tăng tốc bởi AI dưới sự kiểm chứng
+              dữ liệu thực tế của nhóm dự thi liên khoa.
+            </p>
+          </footer>
+        </div>
+      </section>
+
+      <!-- ================= THANH NỔI ĐỔI NGÀNH & GIÁ NHANH Ở MÉP DƯỚI ================= -->
+      <div id="floating-bar" class="floating-bar no-print">
+        <div class="floating-bar-inner">
+          <button type="button" id="floating-picker-btn" class="floating-major-btn">
+            <span id="floating-major-name" class="floating-major-text">Cơ điện tử</span>
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </button>
+          <span class="floating-sep">|</span>
+          <div id="floating-budget-group" class="floating-budgets"></div>
+          <a href="#top" aria-label="Lên đầu sân khấu Showroom" class="floating-top-btn">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m5 12 7-7 7 7"></path>
+              <path d="M12 19V5"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ================= CỬA SỔ CHỌN 35 NGÀNH (CHỈ BUNG RA KHI BẤM) ================= -->
+      <div
+        id="picker-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Chọn ngành học tại EAUT"
+        class="modal-backdrop modal-backdrop--top no-print"
+        hidden
+      >
+        <div class="modal-card modal-card--picker">
+          <div class="picker-head">
+            <div>
+              <h2 class="picker-title">Chọn ngành học của bạn tại EAUT</h2>
+              <p class="picker-sub">Gõ tên ngành có dấu hoặc không dấu để lọc nhanh.</p>
+            </div>
+            <button type="button" id="picker-close-btn" aria-label="Đóng bảng chọn ngành" class="modal-close-lite">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="picker-body">
+            <div class="search-field-wrap">
+              <svg class="search-field-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                id="major-search-input"
+                type="search"
+                aria-label="Tìm nhanh tên ngành"
+                placeholder="Ví dụ: cơ điện tử, đồ họa, kế toán, ngôn ngữ..."
+                class="search-field"
+              />
+            </div>
+
+            <div id="block-filter-group" role="group" aria-label="Lọc theo khối ngành" class="block-filter-row"></div>
+
+            <div id="major-results" class="major-results"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= CỬA SỔ XEM CHI TIẾT KHI BẤM VÀO CHIẾC LAPTOP ================= -->
+      <div
+        id="detail-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Chi tiết hồ sơ phần cứng"
+        class="modal-backdrop modal-backdrop--center no-print"
+        hidden
+      >
+        <div class="modal-card modal-card--detail">
+          <div id="detail-hero" class="detail-hero">
+            <div class="detail-head">
+              <div>
+                <span id="detail-subtitle" class="font-mono detail-subtitle"></span>
+                <h2 id="detail-title" class="font-display detail-title"></h2>
+              </div>
+              <button type="button" id="detail-close-btn" aria-label="Đóng cửa sổ chi tiết" class="modal-close-solid">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div id="detail-laptop-stage" class="detail-laptop-stage"></div>
+
+            <div class="detail-angles-wrap">
+              <div id="detail-angle-group" role="group" aria-label="Chọn góc xem chi tiết" class="detail-angle-group"></div>
+            </div>
+          </div>
+
+          <div id="detail-spec-grid" class="detail-spec-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
